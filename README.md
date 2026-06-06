@@ -26,7 +26,6 @@ public class SandhyaM {
 
     String college    = "Sri Ramakrishna Engineering College, Coimbatore";
     String degree     = "B.E. Computer Science & Engineering (2023–2027)";
-    float  cgpa       = 8.76f;
     String[] roles    = { "Full Stack Developer", "AI/ML Builder", "Problem Solver" };
 
     String[] currentlyLearning = { "Deep Learning", "System Design", "Cloud Architecture" };
