@@ -193,7 +193,7 @@ public class SandhyaM {
 ## 🎓 Education
 
 **Sri Ramakrishna Engineering College** — B.E. Computer Science & Engineering
-`2023 – 2027 (Expected)` · **CGPA: 8.76** · Coimbatore, Tamil Nadu
+`2023 – 2027 (Expected)`   Coimbatore, Tamil Nadu
 
 **Bharatiya Vidya Bhavan** — Higher Secondary Certificate (HSC)
 `Completed 2023`
